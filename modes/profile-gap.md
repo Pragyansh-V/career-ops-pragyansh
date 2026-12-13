@@ -5,7 +5,7 @@ Analyse Pragyansh's profile against a job description and identify
 specific gaps to close. Run this alongside every evaluation.
 
 ## Profile Context
-- MSc AI, Heriot-Watt Edinburgh, graduating July 2026
+- MSc AI, Heriot-Watt Edinburgh, graduated 7 Dec 2026 (Merit; dissertation 75)
 - International student — Graduate Route visa (2 years post-graduation, 
   no sponsorship needed immediately)
 - Dissertation: Reliable Multi-Agent Architectures for Equity Portfolio 
@@ -45,7 +45,7 @@ The single most valuable thing to do before submitting this application.
 
 **Graduation timeline check:**
 - Is this role open now or hiring for a future start date?
-- Does the application deadline fall before July 2026 graduation?
+- Closes within 14 days, or runs past Jan 2029 without sponsorship?
 - If yes — flag whether applying now as a final-year student is appropriate
 
 ## Running gap tracker

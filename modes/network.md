@@ -3,10 +3,10 @@
 ## Purpose
 Help Pragyansh build a professional network systematically to 
 increase job landing probability before and after graduation 
-(July 2026).
+(December 2026).
 
 ## Profile context
-- MSc AI, Heriot-Watt Edinburgh, graduating July 2026
+- MSc AI, Heriot-Watt Edinburgh, graduated 7 Dec 2026 (Merit; dissertation 75)
 - Target: AI Engineer, Applied AI, Responsible AI, Human-AI Interaction
 - Location: Edinburgh → open to all UK
 - Unique angle: AI Engineering + Human-Centred Design + XAI/Responsible AI

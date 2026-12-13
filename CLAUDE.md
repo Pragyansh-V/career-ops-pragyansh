@@ -277,21 +277,30 @@ After every 5 evals, surface the top 3 recurring skill gaps.
 
 ## Graduation deadline context
 
-Pragyansh graduates July 2026 — approximately 3 months away.
-Graduate Route visa starts from graduation date.
+Pragyansh graduated on 7 December 2026 (MSc AI, Heriot-Watt, Merit overall,
+dissertation 75). He holds a 2-year Graduate visa (to about January 2029,
+exact end date to be confirmed) and can start immediately.
+He is actively applying now.
 
 For every evaluation, add a DEADLINE CHECK:
-- Is this a graduate scheme with a specific deadline?
-- If deadline is before July 2026 — flag as APPLY NOW
-- If role needs immediate start — flag as TIMING RISK
-- If role says "starting September 2026 or later" — flag as IDEAL TIMING
-- If application is rolling/ongoing — flag as FLEXIBLE
+- Closes within 14 days → APPLY NOW
+- Fixed-term scheme that runs past January 2029 and does not sponsor
+  → TIMING RISK (visa ends before the programme)
+- Rolling or no deadline → FLEXIBLE
 
-Priority order for applications:
-1. APPLY NOW — deadline approaching
-2. IDEAL TIMING — September 2026 start
-3. FLEXIBLE — apply anytime
-4. TIMING RISK — discuss availability in cover letter
+## Sponsor filter (apply to every evaluation)
+
+Auto-reject, and say which rule applies:
+- "no sponsorship" AND the role or scheme outlasts the visa
+- 5+ years of UK residence required
+- Security clearance required
+- Employer not on the Home Office sponsor register
+
+Judgement call (flag, don't reject):
+- Salary below £35,000, or below £33,400 (note the gap)
+
+Never advise ticking "no sponsorship required". He has the right to work
+now and will need sponsorship later.
 
 ---
 
