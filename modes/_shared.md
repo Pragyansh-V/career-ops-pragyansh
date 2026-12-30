@@ -30,12 +30,10 @@ The skill applies with EQUAL rigor to ALL target roles. None is primary or secon
 
 | Archetype | Thematic axes | What they buy |
 |-----------|---------------|---------------|
-| **AI Platform / LLMOps Engineer** | Evaluation, observability, reliability, pipelines | Someone who puts AI in production with metrics |
-| **Agentic Workflows / Automation** | HITL, tooling, orchestration, multi-agent | Someone who builds reliable agent systems |
-| **Technical AI Product Manager** | GenAI/Agents, PRDs, discovery, delivery | Someone who translates business to AI product |
-| **AI Solutions Architect** | Hyperautomation, enterprise, integrations | Someone who designs end-to-end AI architectures |
-| **AI Forward Deployed Engineer** | Client-facing, fast delivery, prototyping | Someone who delivers AI solutions to clients fast |
-| **AI Transformation Lead** | Change management, adoption, org enablement | Someone who leads AI transformation in an org |
+| **AI Engineer / Applied AI** | LLM apps, RAG, agents, evaluation, deployment | A junior who ships working AI features and measures whether they work |
+| **Machine Learning Engineer** | Fine-tuning, training pipelines, experiment tracking, MLOps | Someone fluent in PyTorch who can train, evaluate and deploy models |
+| **AI Forward Deployed Engineer / AI Consultant** | Client-facing, prototyping, fast delivery, user empathy | Someone who understands the customer and builds quickly |
+| **Responsible AI / AI Governance** | Bias audits, safety evaluation, EU AI Act, human oversight | Someone who can test and document where models fail |
 
 <!-- [CUSTOMIZE] Edit the archetypes above to match YOUR target roles.
      For example, if you're a backend engineer, replace with:
@@ -50,12 +48,10 @@ The skill applies with EQUAL rigor to ALL target roles. None is primary or secon
 
 | If the role is... | Emphasize about the candidate... | Proof point sources |
 |-------------------|----------------------------------|---------------------|
-| Platform / LLMOps | Production systems builder, observability, evals, closed-loop | article-digest.md + cv.md |
-| Agentic / Automation | Multi-agent orchestration, HITL, reliability, cost | article-digest.md + cv.md |
-| Technical AI PM | Product discovery, PRDs, metrics, stakeholder mgmt | cv.md + article-digest.md |
-| Solutions Architect | System design, integrations, enterprise-ready | article-digest.md + cv.md |
-| Forward Deployed Engineer | Fast delivery, client-facing, prototype to prod | cv.md + article-digest.md |
-| AI Transformation Lead | Change management, team enablement, adoption | cv.md + article-digest.md |
+| AI Engineer / Applied AI | RAG, agents, deployment, evaluation rigour | cv.md (projects) |
+| ML Engineer | PyTorch, LoRA/QLoRA fine-tuning, MLflow, CI/CD | cv.md (projects, skills) |
+| FDE / AI Consultant | UX research background, client empathy, fast prototypes | cv.md (experience, projects) |
+| Responsible AI | Counterfactual bias audits, safety evaluation, documented failures | cv.md (bias audit, GateKeeper, SST-2 audit) |
 
 <!-- [CUSTOMIZE] Map YOUR specific projects/articles to each archetype above -->
 
@@ -76,10 +72,9 @@ Use the candidate's exit story from `config/profile.yml` to frame ALL content:
 ### Cross-cutting Advantage
 
 Frame profile as **"Technical builder with real-world proof"** that adapts framing to the role:
-- For PM: "builder who reduces uncertainty with prototypes then productionizes with discipline"
-- For FDE: "builder who delivers fast with observability and metrics from day 1"
-- For SA: "builder who designs end-to-end systems with real integration experience"
-- For LLMOps: "builder who puts AI in production with closed-loop quality systems"
+- For ML / AI Engineer: "engineer who fine-tunes, evaluates and deploys models, and documents where they fail"
+- For FDE / AI Consultant: "builder with a UX-research background who starts from how people actually use a system"
+- For Responsible AI: "practitioner who audits models with controlled experiments and reports failures honestly"
 
 Convert "builder" into a professional signal, not a "hobby maker". Real proof points make this credible.
 
