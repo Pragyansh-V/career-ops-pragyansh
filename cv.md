@@ -1,102 +1,141 @@
 # Pragyansh Vardhan
 
-Edinburgh, United Kingdom | Email: [available on request] | Phone: [available on request] | linkedin.com/in/pragyanshvardhan
+**AI / ML Engineer**
+
+Edinburgh, UK (open to relocation) · Email and phone available on request · [GitHub](https://github.com/Pragyansh-V) · [Hugging Face](https://huggingface.co/Pragyansh14) · [LinkedIn](https://linkedin.com/in/pragyanshvardhan)
 
 ---
 
 ## Summary
 
-AI Engineer and researcher with a strong foundation in multi-agent systems, RAG pipelines, and responsible AI. Currently completing an MSc in Artificial Intelligence at Heriot-Watt University, with a dissertation building a production-grade multi-agent financial AI system (LangGraph, LlamaIndex, EU AI Act compliance). Unique combination of AI engineering depth, human-centred design background, and XAI research experience. Conference presenter. Available from July 2026 across the UK and remotely.
+AI/ML engineer (MSc Artificial Intelligence, Heriot-Watt University, Merit; dissertation 75) with hands-on work in LLM fine-tuning, RAG, multi-agent systems and model evaluation.
+
+Built and deployed ML systems end to end (LoRA classifier live on Hugging Face, Vertex AI endpoint, Docker and GitHub Actions CI/CD, MLflow tracking), audited a toxicity model for identity bias (up to 7.2x disparity), and contributed to the evaluation and training of a safety-aligned medical LLM (100% safety recall on a 20-prompt benchmark).
+
+Seeking AI/ML Engineer roles in the UK, bringing a UX-research background to evaluation and design; right to work in the UK on a 2-year Graduate visa (from 22 December 2026).
 
 ---
 
 ## Education
 
 **MSc Artificial Intelligence** — Heriot-Watt University, Edinburgh
-*September 2024 – July 2026 (expected)*
+September 2025 – December 2026 | Merit overall | Dissertation: 75 (Distinction)
 
-- **Dissertation:** Reliable Multi-Agent Architectures for Equity Portfolio Management — four-agent system (Fundamental Analyst, Quant Specialist, Portfolio Manager, XAI Auditor) built with LangGraph and an adversarial Round Robin debate protocol; RAG pipeline using LlamaIndex + ChromaDB on UK annual reports; evaluated via RAGAS faithfulness metrics and Sharpe Ratio backtesting; designed for EU AI Act Article 14 compliance
-- **Modules:** Machine Learning, NLP, Intelligent Agents, Biologically Inspired Computation, Conversational Agents, Big Data Management, Systems Thinking, Research Methods
+- Modules: Machine Learning and Data Mining, Natural Language Processing, Intelligent Agents, Conversational Agents, Biologically Inspired Computation, Big Data Management, Systems Thinking and Analysis
+- Dissertation: Reliable Multi-Agent Architectures for Equity Portfolio Management (see Projects)
 
 **BSc Computer Science and Mathematics** — Kristu Jayanti College, Bangalore
-*September 2021 – July 2024 | CGPA: 9.4*
-
----
-
-## Technical Skills
-
-| Domain | Technologies |
-|--------|-------------|
-| **AI / ML** | Python, LangGraph, LangChain, LlamaIndex, ChromaDB, RAGAS, RAG pipelines, Multi-agent systems, OpenAI API, Llama 3, yfinance |
-| **Frontend / Web** | React.js, JavaScript, Node.js, HTML5, CSS3, PHP |
-| **Data** | MySQL, MongoDB, SQL, Apache Hadoop |
-| **DevOps** | Git, GitHub, CI/CD pipelines, REST APIs, GraphQL |
-| **Design** | Figma, Adobe Illustrator, UI/UX Design, Responsive Design |
-
----
-
-## Experience
-
-**Content Designer** — Nerdish
-*January 2025 – March 2025 | Bengaluru, India*
-
-- Created graphics and motion design assets for social media campaigns
-- Improved design efficiency by 30% through faster iteration techniques
-
-**UI/UX Designer** — Coders Boutique
-*September 2024 – November 2024 | Bengaluru, India*
-
-- Designed user-centric interfaces for EverythingTalent, an ATS platform
-- Delivered 4+ UX research documents that improved stakeholder alignment
-- Improved user engagement by 25% through intuitive dashboard design
-- Reduced task completion time by 30% through streamlined navigation flows
-
-**UI/UX Designer Intern** — EazyByts
-*August 2024 | Bengaluru, India*
-
-- Designed SEO Shakti, a responsive website for a digital marketing agency
-- Improved page load experience by 20% across devices
-- Increased CTA click-through rates by 25%
-
-**UI/UX Designer** — Software Development Center, Kristu Jayanti College
-*June 2023 – August 2023 | Bangalore, India*
-
-- Designed and maintained web pages for conference portals using Figma
-- Collaborated with backend developers on frontend-backend integration
+September 2021 – July 2024 | CGPA 9.4/10
 
 ---
 
 ## Projects
 
-**Multi-Agent Financial AI System** *(MSc Dissertation, 2025–2026)*
+**Dissertation: Reliable Multi-Agent Architectures for Equity Portfolio Management** — MSc, Heriot-Watt (mark: 75) · [GitHub](https://github.com/Pragyansh-V/alpha-agents-ftse100)
 
-Building a reliable multi-agent system for FTSE 100 equity portfolio management. Four specialised agents (Fundamental Analyst, Quant Specialist, Portfolio Manager, XAI Auditor) communicate via an adversarial Round Robin debate protocol. RAG pipeline ingests UK annual reports using LlamaIndex + ChromaDB. Evaluation combines RAGAS faithfulness metrics and Sharpe Ratio backtesting. Designed for EU AI Act Article 14 compliance.
+- Built a four-agent LangGraph system (Quant Specialist, Fundamental Analyst with RAG, Portfolio Manager, XAI Auditor) to evaluate FTSE 100 equities, designed around EU AI Act Article 14 human-oversight requirements
+- Reached 60% predictive accuracy on a 10-sector stress test against real 3-month returns (±5% threshold), and avoided drawdowns of −14.59% and −9.74% through asymmetric risk handling
+- Stack: Python, LangGraph, Groq (Llama 3.3 70B), FAISS, yfinance, Streamlit, MLflow
 
-*Stack: Python, LangGraph, LangChain, LlamaIndex, ChromaDB, yfinance, Llama 3*
+**GateKeeper: Safety-Aligned Medical Conversational AI** — MSc team project (team of 5) · [GitHub](https://github.com/Pragyansh-V/Healthcare_chatbot)
 
-**MeloMind — AI Music Therapy Application** *(2023–2024)*
+- Contributed to evaluation planning and testing: a 20-prompt benchmark across the SafetyKit taxonomy, with inter-rater agreement of Cohen's κ = 1.000 (safety) and 0.747 (helpfulness) and ROUGE-1 of 0.374
+- Contributed to LLM and safety model training for a Mistral-7B model using 4-bit QLoRA with a weighted multi-adapter merge (safety 0.50 / helpfulness 0.45 / MedMCQA 0.05), achieving 100% safety recall and an 80% improvement over baseline
+- System includes a deterministic clinical router with safe, soft-refusal and hard-refusal paths
+- Stack: Mistral-7B, QLoRA, FastAPI, Flutter, distil-whisper
 
-Conceptualised and designed an AI-powered music therapy application integrating LLMs and the OpenAI API for personalised relaxation and wellbeing recommendations. Proposed system architecture using React, PHP, and MySQL. Presented research at two academic conferences during BSc, exploring the intersection of AI, music therapy, UX design, and mental health.
+**CI/CD Pipeline: Docker + GitHub Actions to Vertex AI** — [GitHub](https://github.com/Pragyansh-V/hf-cicd-pipeline)
 
-*Stack: React, PHP, MySQL, OpenAI API*
+- Automated test, build, push and deploy to Vertex AI on every git push, so releases need zero manual steps; keyless authentication via Workload Identity Federation
+- Containerised a FastAPI model-serving app with Pydantic validation and 7 pytest unit tests
+- Stack: Docker, GitHub Actions, FastAPI, Google Artifact Registry, Vertex AI, pytest
 
-**Coffee Connect — UX/UI Design** *(2024)*
+**MLflow Experiment Tracking Pipeline** — [GitHub](https://github.com/Pragyansh-V/mlflow-experiment-tracking)
 
-End-to-end UX design for a coffee ordering platform: user research, wireframing, prototyping, and usability testing. Built a structured design system ensuring visual and functional consistency across devices.
+- Ran an 18-run hyperparameter sweep (logistic regression, random forest, SVM) on the Wisconsin Breast Cancer dataset; best model logistic regression (C=0.1) with ROC AUC 0.9977
+- Registered the best model in the MLflow Model Registry with a `@production` alias
+- Stack: MLflow 3.x, scikit-learn, SQLite
 
-*Tools: Figma*
+**Cloud Deployment on Google Vertex AI** — [github.com/Pragyansh-V/hf-cloud-deployment](https://github.com/Pragyansh-V/hf-cloud-deployment)
+
+- Deployed a fine-tuned DistilBERT emotion classifier to a live Vertex AI endpoint; REST predictions matched local results, with 81–99% confidence across test inputs
+- Diagnosed and fixed 7 deployment failures (IAM permissions, container compatibility, tokeniser mismatch) and documented each cause
+- Stack: Vertex AI, Cloud Storage, Hugging Face inference container, Python SDK
+
+**Autonomous Research Agent with LangGraph** — [github.com/Pragyansh-V/hf-agent-langgraph](https://github.com/Pragyansh-V/hf-agent-langgraph)
+
+- Built a plan, search and synthesise agent as a LangGraph state machine with three termination strategies (step limit, goal reached, error handling) to prevent runaway loops
+- Ran Llama 3.1 8B locally through Ollama at temperature 0.1 for deterministic routing
+- Stack: LangGraph, Ollama, Wikipedia REST API
+
+**Toxicity Model Bias Audit and Debiasing Experiment** — [github.com/Pragyansh-V/hf-bias-audit](https://github.com/Pragyansh-V/hf-bias-audit)
+
+- Measured identity bias with counterfactual sentence pairs: disparity ratios of 7.22x (sexuality), 4.12x (race) and 3.28x (religion); identical sentences scored 86.5% toxic (Muslim) vs 0.28% (Christian)
+- A LoRA debiasing attempt on 40 balanced examples did not reduce the disparity; documented the root causes (bias held in embeddings, dataset too small) and better approaches
+- Stack: PyTorch, Hugging Face transformers, PEFT, evaluate, pandas
+
+**RAG Pipeline built from scratch** — [github.com/Pragyansh-V/hf-rag-pipeline](https://github.com/Pragyansh-V/hf-rag-pipeline)
+
+- Built chunking, MiniLM embeddings, a FAISS index and grounded generation (Llama 3.3 70B via Groq) with source citations in a Gradio app, over a 6-document knowledge base
+- Verified the system refuses out-of-scope questions instead of inventing an answer
+- Stack: sentence-transformers, FAISS, LangChain, Groq, Gradio
+
+**DistilBERT Emotion Classifier with LoRA** — [Hugging Face model](https://huggingface.co/Pragyansh14/distilbert-emotion-classifier) · [github.com/Pragyansh-V/-hf-finetuning-distilbert](https://github.com/Pragyansh-V/-hf-finetuning-distilbert)
+
+- Cut trainable parameters from 66.9M to 742K (1.1%) with LoRA while reaching 87.3% accuracy and 0.87 weighted F1 on 6-class emotion classification; trained in 11 minutes on Apple MPS
+- Identified that the minority class (surprise, F1 0.73) is served worst and proposed class-weighted loss; published the model on Hugging Face Hub
+- Stack: PyTorch, Hugging Face Trainer, PEFT
+
+**SST-2 Sentiment Model Audit** — [github.com/Pragyansh-V/hf-sentiment-audit](https://github.com/Pragyansh-V/hf-sentiment-audit)
+
+- Audited a pre-trained sentiment model: 91.1% accuracy, but errors clustered at 0.99 confidence, so confidence scores cannot serve as a reliability filter; true-positive rate 93% vs true-negative rate 89%
+- Stack: PyTorch, Hugging Face, pandas, seaborn
 
 ---
 
-## Research & Presentations
+## Experience
 
-- Presented MeloMind AI music therapy research at **two academic conferences**, Kristu Jayanti College (2023–2024)
-- Submitted dissertation background report on Reliable Multi-Agent Architectures for Equity Portfolio Management, Heriot-Watt University (April 2026)
+**Crew Member** — McDonald's, Edinburgh
+January 2026 – Present
+
+- Customer-facing role in a high-volume, time-pressured environment, held alongside a full MSc workload and personal projects
+
+**Content Designer** — Nerdish, Bengaluru
+January 2025 – March 2025
+
+- Created graphics and motion assets for social campaigns; improved design efficiency by 30% through faster iteration
+
+**UI/UX Designer** — Coders Boutique, Bengaluru
+September 2024 – November 2024
+
+- Designed interfaces for EverythingTalent, an applicant-tracking platform; improved user engagement by 25% (KPI dashboard) and cut task completion time by 30% (streamlined navigation)
+- Delivered 4+ UX research documents that aligned stakeholders and prioritised features
+
+**UI/UX Designer Intern** — EazyByts, Bengaluru
+August 2024
+
+- Designed SEO Shakti, a responsive site for a digital-marketing agency; increased CTA click-through by 25%
+
+**UI/UX Designer** — Software Development Center, Kristu Jayanti College
+June 2023 – August 2023
+
+- Designed conference-portal pages in Figma and worked with backend developers on integration
 
 ---
 
-## Additional
+## Technical Skills
 
-- **Visa:** International student (Student Visa); transitioning to Graduate Route visa post-graduation (July 2026)
-- **Availability:** July 2026 onwards
-- **Location:** Open to Edinburgh, London, Manchester, and Remote roles across the UK
+- **ML / AI:** PyTorch, Hugging Face Transformers, scikit-learn, LoRA, QLoRA, PEFT, sentence-transformers, FAISS, RAGAS
+- **LLMs and agents:** LangGraph, LangChain, Groq API, Ollama, Llama 3.x, Mistral, DistilBERT, BERT, T5
+- **MLOps and cloud:** MLflow, Docker, GitHub Actions, Google Vertex AI, Cloud Storage, Artifact Registry, Workload Identity Federation
+- **Backend:** FastAPI, REST APIs, Pydantic, Gradio, Streamlit
+- **Languages and data:** Python, SQL, pandas, NumPy, JavaScript; MySQL, MongoDB, Neo4j (Cypher), Cassandra
+- **Evaluation:** Cohen's κ, ROUGE, RAGAS, counterfactual testing, disparity ratios, backtesting
+- **Design:** Figma, UX research, usability testing, prototyping
+
+---
+
+## Certifications
+
+- Google UX Design Professional Certificate (Coursera)
+- NPTEL Database Management Systems (IIT); Programming in Java (IIT); Introduction to Python (Kristu Jayanti College)

@@ -32,3 +32,9 @@ node_modules/
 .claude/settings.local.json
 .claude/memory/
 career-dashboard
+
+# Job scanner
+.env
+data/jobs.csv
+data/sponsors.csv
+data/scan.log
