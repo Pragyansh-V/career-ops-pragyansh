@@ -100,8 +100,14 @@ January 2026 – Present
 
 - Customer-facing role in a high-volume, time-pressured environment, held alongside a full MSc workload and personal projects
 
+**Product and UX Designer (Freelance)** — FiloWise
+April 2025 – June 2025
+
+- Redesigned the information architecture and navigation so startup clients can more easily understand the services and start engagements
+- Built a responsive Figma design system (components, typography, spacing, accessibility notes) with developer handoff specs
+
 **Content Designer** — Nerdish, Bengaluru
-January 2025 – March 2025
+January 2025 – April 2025
 
 - Created graphics and motion assets for social campaigns; improved design efficiency by 30% through faster iteration
 
